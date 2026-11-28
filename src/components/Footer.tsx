@@ -4,6 +4,7 @@ import { useLang } from "@/context/LanguageContext";
 import { dictionary } from "@/context/dictionary";
 import Link from "next/link";
 import Image from "next/image";
+import { CONTACT, whatsappLink } from "@/lib/contact";
 
 export default function Footer() {
   const { lang } = useLang();
@@ -82,8 +83,26 @@ export default function Footer() {
         <div>
           <h4 className="text-white font-semibold mb-4">{t.contact}</h4>
           <div className="space-y-2 text-sm">
-            <div>Email: info@damarusfood.com</div>
-            <div>Phone: +62 812 0000 0000</div>
+            <div>
+              Email:{" "}
+              <a
+                href={`mailto:${CONTACT.email}`}
+                className="hover:text-orange-400"
+              >
+                {CONTACT.email}
+              </a>
+            </div>
+            <div>
+              {t.phoneLabel}:{" "}
+              <a
+                href={whatsappLink()}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-orange-400"
+              >
+                {CONTACT.phoneDisplay}
+              </a>
+            </div>
             <div>Indonesia</div>
           </div>
         </div>

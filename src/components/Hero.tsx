@@ -23,9 +23,8 @@ export default function Hero() {
         className="
           absolute inset-0
           bg-gradient-to-br
-          from-[#fff3e8]
-          via-[#ffd6a5]
-          to-[#ff9e57]
+          from-[#fff3e8] via-[#ffd6a5] to-[#ff9e57]
+          dark:from-gray-950 dark:via-[#2a1608] dark:to-[#5a2e0f]
           -z-30
         "
       />
@@ -97,12 +96,16 @@ export default function Hero() {
         "
       >
         <div>
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight text-gray-900">
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight text-gray-900 dark:text-white">
             {t.heroTitle1}
-            <span className="block text-orange-600">{t.heroTitle2}</span>
+            <span className="block text-orange-600 dark:text-orange-400">{t.heroTitle2}</span>
           </h1>
 
-          <p className="text-gray-800 mb-6 max-w-lg text-lg">{t.heroDesc}</p>
+          <p className="text-gray-800 dark:text-gray-200 mb-2 max-w-lg text-lg">{t.heroDesc}</p>
+
+          <p className="text-orange-600 dark:text-orange-400 font-semibold mb-6 text-xl">
+            {t.heroTagline}
+          </p>
 
           <div className="flex flex-wrap gap-4">
             <Link
@@ -125,10 +128,10 @@ export default function Hero() {
               href="/catalog"
               className="
         px-7 py-3
-        border border-gray-400
-        text-gray-800
+        border border-gray-400 dark:border-gray-600
+        text-gray-800 dark:text-gray-200
         rounded-xl
-        hover:bg-white/60
+        hover:bg-white/60 dark:hover:bg-white/10
         transition
         font-semibold
       "
@@ -138,22 +141,79 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="relative flex justify-center">
-          <img
-            src="/products/group.png"
-            className="
-              relative
-              w-full
-              max-w-[720px]
-              lg:max-w-[780px]
-              scale-105 md:scale-110
-              drop-shadow-[0_45px_70px_rgba(0,0,0,0.25)]
-              animate-float
-              hover:scale-[1.15]
-              transition
-              duration-500
-            "
-          />
+        <div className="relative flex justify-center h-[360px] md:h-[460px]">
+          {[
+            {
+              src: "/products/chitop.png",
+              alt: "Chitop Potato Chip Sapi Panggang",
+              x: "-34%",
+              y: "-8%",
+              rotate: -15,
+              delay: "0s",
+            },
+            {
+              src: "/products/chitop2.png",
+              alt: "Chitop Potato Chip Rumput Laut",
+              x: "-8%",
+              y: "-24%",
+              rotate: 8,
+              delay: "0.4s",
+            },
+            {
+              src: "/products/ikako.png",
+              alt: "Ikako Jajan Rasa Cumi",
+              x: "16%",
+              y: "-16%",
+              rotate: -8,
+              delay: "0.8s",
+            },
+            {
+              src: "/products/minari.png",
+              alt: "Minari Mie Remes",
+              x: "36%",
+              y: "0%",
+              rotate: 12,
+              delay: "1.2s",
+            },
+            {
+              src: "/products/robustar.png",
+              alt: "Robustar Makaroni Krispi BBQ",
+              x: "-12%",
+              y: "14%",
+              rotate: 5,
+              delay: "1.6s",
+            },
+          ].map((p, i) => (
+            <div
+              key={p.src}
+              className="absolute group"
+              style={{
+                left: `calc(50% + ${p.x})`,
+                top: `calc(50% + ${p.y})`,
+                transform: `translate(-50%, -50%) rotate(${p.rotate}deg)`,
+                zIndex: 20 + i,
+              }}
+            >
+              <img
+                src={p.src}
+                alt={p.alt}
+                className="
+                  animate-float
+                  w-36 h-36
+                  md:w-48 md:h-48
+                  lg:w-56 lg:h-56
+                  object-contain
+                  drop-shadow-[0_25px_35px_rgba(0,0,0,0.25)]
+                  group-hover:scale-110
+                  group-hover:drop-shadow-[0_35px_45px_rgba(0,0,0,0.3)]
+                  transition-transform
+                  duration-500
+                  cursor-pointer
+                "
+                style={{ animationDelay: p.delay }}
+              />
+            </div>
+          ))}
         </div>
       </div>
     </section>

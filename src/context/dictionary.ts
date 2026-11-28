@@ -4,20 +4,23 @@ export const dictionary = {
     heroTitle2: "Bold Everyday Moments",
     heroDesc:
       "Discover irresistible Indonesian flavors designed to energize your day.",
+    heroTagline: "Every Bite Hits Different!",
 
     explore: "Explore Products",
     catalog: "View Catalog",
 
-    aboutTitle: "PT Damarus Food Indonesia",
+    aboutTitle: "PT. Damarus Food Indonesia",
     aboutP1:
-      "Damarus Food is dedicated to crafting high-quality snacks inspired by Indonesian flavors and modern consumer tastes.",
+      "PT Damarus Food Industri is a leading food manufacturer focused on consumer goods, consistently delivering high-quality products that match consumer needs and market growth for over three decades.",
     aboutP2:
-      "From local distribution to broader retail presence, our focus is on reliability, taste, and long-term brand growth.",
+      "Our brand portfolio — including Chitop, Sakura, Riri, and other popular labels — has built a strong presence and recognition in the market.",
+    aboutP3:
+      "As part of our commitment to continuous improvement, quality, and food safety, PT Damarus Food Industri has implemented and consistently runs the HACCP (Hazard Analysis and Critical Control Points) system, ensuring every product meets the highest standards of safety and quality.",
 
-    stats1: "Product Variants",
-    stats2: "Distribution Areas",
-    stats3: "Quality Commitment",
-    stats4: "Established",
+    stats1: "Years of Experience",
+    stats2: "Brand Portfolio",
+    stats3: "Food Safety Certified",
+    stats4: "Quality Commitment",
 
     productsTitle: "Our Products",
     productsDesc:
@@ -33,14 +36,19 @@ export const dictionary = {
       "Classic flavor with reliable quality.",
     ],
 
-    contactTitle: "Get in Touch",
-    contactDesc: "Interested in distribution or partnerships? Reach out to us.",
+    contactTitle: "Questions & Suggestions",
+    contactDesc:
+      "Have a question or suggestion about Damarus Food products? Don't hesitate to contact us today and find out what we can do for you.",
     name: "Name",
+    email: "Email",
     message: "Message",
     send: "Send Message",
+    sending: "Sending...",
     location: "Location",
+    phoneLabel: "Phone",
 
-    footerDesc: "Crafting quality snacks inspired by Indonesian flavors.",
+    footerDesc:
+      "PT Damarus Food Industri is a leading food manufacturer focused on consumer goods, consistently delivering high-quality products for over three decades.",
     company: "Company",
     support: "Support",
     privacy: "Privacy Policy",
@@ -96,20 +104,23 @@ export const dictionary = {
     heroTitle2: "Momen Sehari-hari",
     heroDesc:
       "Nikmati cita rasa khas Indonesia yang dirancang untuk menemani aktivitas Anda.",
+    heroTagline: "Tiap Gigitan Pasti Hit!",
 
     explore: "Lihat Produk",
     catalog: "Lihat Katalog",
 
-    aboutTitle: "PT Damarus Food Indonesia",
+    aboutTitle: "PT. Damarus Food Indonesia",
     aboutP1:
-      "Damarus Food berkomitmen menghadirkan camilan berkualitas tinggi yang terinspirasi dari cita rasa Indonesia.",
+      "PT Damarus Food Industri adalah perusahaan manufaktur makanan terkemuka yang berfokus pada produk consumer goods, secara konsisten menghadirkan produk berkualitas tinggi yang sesuai dengan kebutuhan konsumen dan pertumbuhan pasar selama lebih dari tiga dekade.",
     aboutP2:
-      "Dari distribusi lokal hingga pasar ritel luas, fokus kami pada keandalan, rasa, dan pertumbuhan merek jangka panjang.",
+      "Portofolio merek kami — termasuk Chitop, Sakura, Riri, serta berbagai label populer lainnya — telah berhasil membangun kehadiran dan pengakuan yang kuat di pasar.",
+    aboutP3:
+      "Sebagai bagian dari komitmen kami terhadap peningkatan berkelanjutan, kualitas, dan keamanan pangan, PT Damarus Food Industri telah menerapkan serta secara konsisten menjalankan sistem HACCP (Hazard Analysis and Critical Control Points), guna memastikan setiap produk yang dihasilkan memenuhi standar tertinggi dalam aspek keamanan maupun mutu.",
 
-    stats1: "Varian Produk",
-    stats2: "Area Distribusi",
-    stats3: "Komitmen Kualitas",
-    stats4: "Didirikan",
+    stats1: "Tahun Pengalaman",
+    stats2: "Portofolio Brand",
+    stats3: "Sertifikasi Keamanan Pangan",
+    stats4: "Komitmen Kualitas",
 
     productsTitle: "Produk Kami",
     productsDesc:
@@ -125,15 +136,19 @@ export const dictionary = {
       "Varian klasik dengan kualitas konsisten.",
     ],
 
-    contactTitle: "Hubungi Kami",
-    contactDesc: "Tertarik distribusi atau kerja sama? Silakan hubungi kami.",
+    contactTitle: "Pertanyaan & Saran",
+    contactDesc:
+      "Punya pertanyaan atau saran terhadap produk-produk Damarus Food? Jangan ragu hubungi kami hari ini dan temukan apa yang bisa kami lakukan untuk Anda.",
     name: "Nama",
+    email: "Email",
     message: "Pesan",
     send: "Kirim Pesan",
+    sending: "Mengirim...",
     location: "Lokasi",
+    phoneLabel: "Telepon",
 
     footerDesc:
-      "Menghadirkan camilan berkualitas terinspirasi cita rasa Indonesia.",
+      "PT Damarus Food Industri adalah perusahaan manufaktur makanan terkemuka yang berfokus pada produk consumer goods berkualitas tinggi selama lebih dari tiga dekade.",
     company: "Perusahaan",
     support: "Dukungan",
     privacy: "Kebijakan Privasi",
